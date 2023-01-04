@@ -1,4 +1,4 @@
-本作業複製同學並且理解後撰寫一次執行
+本作業複製李易同學並且理解後撰寫一次執行
 ```js
 import { Application } from "https://deno.land/x/oak/mod.ts";
 

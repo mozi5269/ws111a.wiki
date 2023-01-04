@@ -1,4 +1,4 @@
-本作業複製同學並且理解後撰寫一次執行
+本作業複製李易同學，理解後無修改直接使用
 
 [index.html](https://github.com/mozi5269/ws111a/blob/main/index.html)
 
